@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>융며들기 테스트 | 추계예술대학교 융합예술학부</title>
+<style>
+:root{--ink:#171717;--muted:#706f69;--lime:#c8ed91;--orange:#ffb34f;--purple:#9b55b5;--pink:#f7dce9;--line:#e9e6dc;--paper:#fffefa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 5% 5%,#f0f8d7 0,transparent 27%),radial-gradient(ellipse at 95% 8%,#f8e4f0 0,transparent 25%),radial-gradient(ellipse at 90% 90%,#eee3fa 0,transparent 28%),#fffefa;font-family:Inter,"Pretendard","Noto Sans KR",system-ui,sans-serif;color:var(--ink);min-height:100vh}
+.wrap{max-width:960px;margin:0 auto;padding:28px 22px 56px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:22px}.brand{font-size:11px;letter-spacing:.16em;font-weight:800;color:#282820}.tag{font-size:11px;border:1px solid #dedbcf;border-radius:99px;padding:7px 11px;color:#555348;background:#ffffffb8}
+.shell{background:#ffffffed;border:1px solid #efede4;border-radius:26px;box-shadow:0 18px 55px #4e49300d;overflow:hidden}.hero{padding:52px 54px 42px;background:radial-gradient(ellipse at 0% 0%,#eff8d8 0,transparent 32%),radial-gradient(ellipse at 100% 0%,#f9e4f0 0,transparent 32%),linear-gradient(120deg,#fffefa,#fffdf7 55%,#fff9f0);position:relative}.eyebrow{font-size:11px;letter-spacing:.19em;font-weight:900;color:#68675b}.hero h1{font-size:clamp(36px,6vw,64px);line-height:1.1;letter-spacing:-.065em;margin:20px 0 16px;font-weight:900}.hero h1 em{font-style:normal;display:inline-block;color:#fff;background:linear-gradient(100deg,#bde88b,#ffc05e);padding:3px 16px 8px;margin-top:5px}.hero p{color:#55534c;line-height:1.85;margin:0;max-width:580px;font-size:15px}.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}.chip{background:#ffffffc9;border:1px solid #e9e5d9;border-radius:99px;padding:8px 12px;font-size:12px;color:#5c5a50}
+.content{padding:34px 54px 44px}.startrow{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.hint{font-size:13px;color:var(--muted);line-height:1.65;margin-top:5px}.btn{border:0;border-radius:999px;background:linear-gradient(100deg,#a8d978,#ffb24d);color:#171717;padding:14px 23px;font-size:14px;font-weight:900;cursor:pointer;box-shadow:0 7px 18px #c5c27b30;transition:.18s}.btn:hover{transform:translateY(-2px);filter:saturate(1.08)}.btn.secondary{background:#fff;color:#34332d;border:1px solid #dedbcf;box-shadow:none}.btn:disabled{opacity:.42;cursor:not-allowed;transform:none}.btn:focus-visible,.option:focus-visible{outline:3px solid #b6dc7d;outline-offset:3px}
+.progressline{height:7px;background:#f0eee6;border-radius:99px;overflow:hidden;margin:0 0 24px}.progressfill{height:100%;width:0;background:linear-gradient(90deg,#b9e887,#ffb34f);transition:width .25s}.qtop{display:flex;justify-content:space-between;color:#77756a;font-size:12px;font-weight:800;margin-bottom:12px}.question{font-size:clamp(24px,4vw,34px);letter-spacing:-.045em;margin:0 0 8px}.sub{font-size:14px;color:var(--muted);margin:0 0 24px}.options{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.option{border:1px solid var(--line);background:#fff;border-radius:18px;padding:18px 16px;text-align:left;cursor:pointer;min-height:148px;transition:.18s;color:var(--ink)}.option:hover{border-color:#c6d99e;transform:translateY(-2px);box-shadow:0 9px 22px #53346b0d}.option.selected{border:2px solid #a6d36f;background:linear-gradient(135deg,#f5fbe9,#fff8ed);padding:17px 15px}.option .emoji{font-size:25px;display:block;margin-bottom:13px}.option strong{display:block;font-size:15px;margin-bottom:7px}.option small{display:block;color:#817f75;line-height:1.55;font-size:12px}.nav{display:flex;justify-content:space-between;align-items:center;margin-top:25px;gap:12px}.hidden{display:none!important}
+.resulthead{text-align:center;padding:12px 0 28px}.resultbadge{display:inline-block;border-radius:99px;background:#f1f6e5;color:#657c3c;padding:8px 13px;font-size:12px;font-weight:900}.resulthead h2{font-size:clamp(28px,5vw,42px);letter-spacing:-.05em;margin:14px 0 8px}.resulthead p{color:var(--muted);line-height:1.7;margin:0 auto;max-width:600px}.resultgrid{display:grid;grid-template-columns:1fr 1.1fr;gap:16px}.resultcard,.coursecard{border:1px solid var(--line);border-radius:20px;padding:22px;background:#fff}.resultcard{background:linear-gradient(145deg,#f0f8df,#fff2e1)}.resultcard .bigemoji{font-size:35px}.resultcard h3{font-size:21px;margin:10px 0 7px}.resultcard p{color:#716f65;font-size:13px;line-height:1.7;margin:0}.sectionlabel{font-size:11px;letter-spacing:.12em;color:#85816d;font-weight:900;margin:0 0 12px}.coursecard h3{font-size:19px;margin:0 0 8px}.coursecard p{font-size:13px;line-height:1.7;color:#706f67;margin:0 0 14px}.course{padding:15px 0;border-top:1px solid #eeeae0}.course:first-of-type{border-top:0;padding-top:0}.course h4{margin:0 0 6px;font-size:15px}.course .desc{font-size:12px;color:#706f67;line-height:1.7;overflow-wrap:anywhere}.status{display:inline-flex;align-items:center;border-radius:99px;padding:6px 9px;font-size:11px;font-weight:900;margin-top:9px}.yes{background:#eaf4dd;color:#557c31}.check{background:#fff0d8;color:#91631f}.note{background:#fbfaf5;border:1px dashed #d9d5c8;border-radius:14px;padding:13px 15px;color:#777469;font-size:11px;line-height:1.65;margin-top:16px}.actions{display:flex;justify-content:center;gap:10px;margin-top:24px;flex-wrap:wrap}.foot{text-align:center;color:#8d8a7e;font-size:11px;margin-top:18px;line-height:1.7}.mini{display:flex;gap:7px;flex-wrap:wrap;margin-top:13px}.mini span{font-size:11px;background:#f5f3e9;border-radius:8px;padding:6px 8px;color:#686658}
+@media(max-width:700px){.wrap{padding:14px 10px 28px}.top{align-items:flex-start;margin:0 3px 13px}.brand{font-size:9px;letter-spacing:.1em;max-width:58%}.tag{font-size:10px;padding:6px 9px;white-space:nowrap}.shell{border-radius:20px}.hero{padding:34px 22px 28px}.hero h1{font-size:clamp(34px,10vw,47px);margin:15px 0 13px}.hero p{font-size:13px;line-height:1.75}.chips{gap:6px;margin-top:18px}.chip{font-size:10px;padding:7px 9px}.content{padding:25px 20px 28px}.startrow{align-items:flex-start}.startrow>div{width:100%}.startrow .btn{width:100%}.options{grid-template-columns:1fr;gap:9px}.option{min-height:0;padding:14px 13px;display:flex;gap:13px;align-items:center}.option.selected{padding:13px 12px}.option .emoji{margin:0;font-size:24px;flex:0 0 30px}.option strong{font-size:14px}.option small{font-size:11px}.resultgrid{grid-template-columns:1fr}.resultcard,.coursecard{padding:18px}.question{font-size:25px}.sub{font-size:12px;line-height:1.6}.nav .btn{padding:12px 15px;font-size:12px}.foot{font-size:10px;padding:0 8px}.resulthead h2{font-size:29px}}
+@media(max-width:360px){.wrap{padding-left:8px;padding-right:8px}.hero{padding-left:17px;padding-right:17px}.content{padding-left:15px;padding-right:15px}.hero h1{font-size:32px}.nav{gap:7px}.nav .btn{padding:11px 12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><div class="brand">CHUGYE UNIVERSITY FOR THE ARTS</div><div class="tag">융합예술학부 캠페인</div></div>
+  <main class="shell">
+    <section id="intro">
+      <div class="hero"><div class="eyebrow">FIND YOUR CLASS</div><h1>나와 잘 맞는<br><em>전공 수업</em>은?</h1><p>평소 관심 있는 활동을 골라보세요.<br>나의 취향과 연결되는 융합예술학부의 전공과 수업을 소개해 드릴게요.</p><div class="chips"><span class="chip">약 1분 소요</span><span class="chip">총 3개 질문</span><span class="chip">나에게 맞는 수업 찾기</span></div></div>
+      <div class="content"><div class="startrow"><div><strong>가볍게 선택하고, 새로운 수업을 발견해 보세요.</strong><div class="hint">정답은 없어요. 가장 끌리는 선택지를 골라주세요.</div></div><button class="btn" onclick="startQuiz()">테스트 시작하기 →</button></div></div>
+    </section>
+    <section id="quiz" class="content hidden">
+      <div class="qtop"><span id="stepLabel">QUESTION 01 / 03</span><span id="stepCount">1 of 3</span></div><div class="progressline"><div id="progress" class="progressfill"></div></div>
+      <h2 id="qTitle" class="question"></h2><p id="qSub" class="sub">가장 해보고 싶은 활동을 선택해 주세요.</p><div id="options" class="options"></div>
+      <div class="nav"><button class="btn secondary" onclick="prevQuestion()" id="prevBtn">← 이전</button><button class="btn" onclick="nextQuestion()" id="nextBtn" disabled>다음 질문 →</button></div>
+    </section>
+    <section id="result" class="content hidden">
+      <div class="resulthead"><span class="resultbadge">YOUR CLASS MATCH</span><h2 id="resultTitle">나의 관심 분야</h2><p id="resultLead"></p></div>
+      <div class="resultgrid"><div class="resultcard"><div class="sectionlabel">RECOMMENDED MAJOR</div><div class="bigemoji" id="resultEmoji">✨</div><h3 id="majorName"></h3><p id="majorDesc"></p><div class="mini" id="keywords"></div></div><div class="coursecard"><div class="sectionlabel">RECOMMENDED CLASSES</div><div id="courseList"></div></div></div>
+      <div class="note">※ 본 페이지는 캠페인 시안입니다. 수업 소개와 활동·결과물 예시는 이해를 돕기 위한 예시이며, 실제 강의계획서와 수업 자료를 확인한 뒤 수정해야 합니다. 타 학부 수강 가능 여부는 학기별 개설 및 수강 제한에 따라 달라질 수 있습니다.</div>
+      <div class="actions"><button class="btn secondary" onclick="restart()">다시 테스트하기</button><button class="btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">처음으로 ↑</button></div>
+    </section>
+  </main>
+  <div class="foot">추계예술대학교 융합예술학부 · 융며들기 테스트<br>낯설었던 융합예술학부에 자연스럽게 융며들다.</div>
+</div>
+<script>
+const questions=[
+ {title:'가장 흥미를 느끼는 활동은?',sub:'평소 해보고 싶었던 활동을 골라보세요.',opts:[
+  {e:'📝',t:'아이디어를 기획하고 알리기',d:'사람들의 관심을 끌 콘텐츠와 홍보 방법을 고민하기',k:'business'},
+  {e:'🎬',t:'영상과 장면을 깊이 들여다보기',d:'영화의 이미지와 소리, 화면의 의미를 발견하기',k:'story'},
+  {e:'🤖',t:'AI와 새로운 기술로 만들기',d:'인공지능 도구와 코딩으로 콘텐츠를 구현하기',k:'meta'}]},
+ {title:'어떤 과제를 해보고 싶나요?',sub:'가장 재미있을 것 같은 과제를 선택해 주세요.',opts:[
+  {e:'📣',t:'콘텐츠 마케팅 전략 세우기',d:'타깃을 분석하고 효과적인 홍보 기획안 만들기',k:'business'},
+  {e:'🎞️',t:'영화 속 장면과 연출 분석하기',d:'구도와 색채, 움직임이 전달하는 감정 읽기',k:'story'},
+  {e:'💻',t:'AI를 활용한 콘텐츠 실험하기',d:'간단한 프로그램이나 디지털 결과물 만들어 보기',k:'meta'}]},
+ {title:'더 알아보고 싶은 분야는?',sub:'지금 가장 관심이 가는 분야를 선택해 주세요.',opts:[
+  {e:'📈',t:'콘텐츠 산업과 마케팅',d:'좋은 콘텐츠가 사람들에게 선택되는 과정',k:'business'},
+  {e:'🎥',t:'영화와 영상의 미학',d:'영상 언어와 시각적 표현의 방식',k:'story'},
+  {e:'✨',t:'인공지능과 디지털 기술',d:'새로운 기술이 콘텐츠를 바꾸는 가능성',k:'meta'}]}
+];
+const data={
+ business:{name:'콘텐츠비즈니스',emoji:'📣',desc:'콘텐츠를 기획하고, 사람들과 연결하며, 더 많은 가치를 만들어내는 분야에 관심이 있어요.',keywords:['콘텐츠 기획','마케팅','타깃 분석'],courses:[
+  {name:'마케팅',desc:'시안용 소개: 소비자와 시장을 이해하고, 콘텐츠·브랜드의 가치를 효과적으로 전달하는 마케팅 관점을 살펴보는 수업입니다.',activity:'주요 활동 예시: 타깃 분석, 사례 조사, 마케팅 전략 및 캠페인 기획',output:'결과물 예시: 타깃 분석 자료, 마케팅 기획안',status:'타 학부 수강 가능',yes:true},
+  {name:'콘텐츠기획개발',desc:'시안용 소개: 아이디어를 구체적인 콘텐츠 기획으로 발전시키고, 기획 의도와 실행 방향을 설계하는 수업입니다.',activity:'주요 활동 예시: 아이디어 발상, 콘텐츠 구성 및 기획안 작성',output:'결과물 예시: 콘텐츠 기획서, 프로젝트 제안서',status:'타 학부 수강 가능',yes:true}]},
+ story:{name:'콘텐츠스토리',emoji:'🎬',desc:'영상의 이미지와 장면, 표현 방식을 관찰하고 그 안에 담긴 의미를 발견하는 분야에 관심이 있어요.',keywords:['영화·영상','시각적 표현','장면 분석'],courses:[
+  {name:'영상미학',desc:'시안용 소개: 영상의 이미지와 형식, 시각적 표현이 관객에게 전달하는 의미와 미적 경험을 탐구하는 수업입니다.',activity:'주요 활동 예시: 영상 장면 관찰, 시각적 요소 분석, 작품 감상 및 토론',output:'결과물 예시: 영상 장면 분석문, 작품 비평 또는 발표 자료',status:'타 학부 수강 가능 여부 확인 필요',yes:false}]},
+ meta:{name:'메타콘텐츠',emoji:'🤖',desc:'인공지능과 디지털 기술을 활용해 새로운 방식으로 콘텐츠를 만들고 구현하는 분야에 관심이 있어요.',keywords:['인공지능','디지털 기술','콘텐츠 구현'],courses:[
+  {name:'인공지능프로그래밍',desc:'시안용 소개: 인공지능의 기본 개념과 프로그래밍을 익히고, AI 기술을 활용한 다양한 가능성을 실습하는 수업입니다.',activity:'주요 활동 예시: 프로그래밍 기초 실습, AI 도구 활용, 간단한 프로젝트 구현',output:'결과물 예시: AI 활용 프로젝트, 간단한 프로그램 또는 디지털 콘텐츠',status:'타 학부 수강 가능',yes:true}]}
+};
+let current=0,answers=[];
+function startQuiz(){document.getElementById('intro').classList.add('hidden');document.getElementById('result').classList.add('hidden');document.getElementById('quiz').classList.remove('hidden');current=0;answers=[];renderQuestion();}
+function renderQuestion(){const q=questions[current];document.getElementById('stepLabel').textContent=`QUESTION 0${current+1} / 03`;document.getElementById('stepCount').textContent=`${current+1} of 3`;document.getElementById('progress').style.width=`${(current+1)/3*100}%`;document.getElementById('qTitle').textContent=q.title;document.getElementById('qSub').textContent=q.sub;document.getElementById('prevBtn').style.visibility=current===0?'hidden':'visible';document.getElementById('nextBtn').textContent=current===2?'결과 확인하기 →':'다음 질문 →';document.getElementById('nextBtn').disabled=!answers[current];document.getElementById('options').innerHTML=q.opts.map((o,i)=>`<button class="option ${answers[current]===o.k?'selected':''}" onclick="choose('${o.k}')"><span class="emoji">${o.e}</span><span><strong>${o.t}</strong><small>${o.d}</small></span></button>`).join('');}
+function choose(k){answers[current]=k;renderQuestion();}
+function nextQuestion(){if(!answers[current])return;if(current<2){current++;renderQuestion()}else showResult()}
+function prevQuestion(){if(current>0){current--;renderQuestion()}}
+function showResult(){const counts={business:0,story:0,meta:0};answers.forEach(k=>counts[k]++);let winner=['business','story','meta'].sort((a,b)=>counts[b]-counts[a])[0];if(counts[winner]===1){winner=answers[2]||answers[0]};const d=data[winner];document.getElementById('quiz').classList.add('hidden');document.getElementById('result').classList.remove('hidden');document.getElementById('resultTitle').textContent='당신은 이런 수업에 끌리는군요!';document.getElementById('resultLead').textContent='선택한 답변을 바탕으로 관심 분야와 연결되는 전공 및 수업을 추천해 드려요.';document.getElementById('resultEmoji').textContent=d.emoji;document.getElementById('majorName').textContent=d.name;document.getElementById('majorDesc').textContent=d.desc;document.getElementById('keywords').innerHTML=d.keywords.map(x=>`<span>${x}</span>`).join('');document.getElementById('courseList').innerHTML=d.courses.map(c=>`<div class="course"><h4>${c.name}</h4><div class="desc">${c.desc}<br><br><b>주요 활동</b><br>${c.activity}<br><br><b>결과물 예시</b><br>${c.output}</div><span class="status ${c.yes?'yes':'check'}">${c.status}</span></div>`).join('');window.scrollTo({top:0,behavior:'smooth'});}
+function restart(){document.getElementById('result').classList.add('hidden');document.getElementById('intro').classList.remove('hidden');window.scrollTo({top:0,behavior:'smooth'});}
+</script>
+</body>
+</html>
